@@ -436,3 +436,106 @@ aside button.chosen,aside button:hover{
   body{font-size:14px!important}
   main{background:var(--canvas)!important}
 }
+
+
+/* Low-glare neutral palette + explicit sidebar navigation contrast */
+:root{
+  --ink:#202b35;
+  --muted:#4d5964;
+  --canvas:#e8e6e0;
+  --surface:#f5f4ef;
+  --line:#d2d0c8;
+  --navy:#172b40;
+  --navy-2:#263f56;
+}
+html,body,.app,main{
+  background:#e8e6e0!important;
+  color:#202b35!important;
+}
+body{color:#202b35!important}
+main{background:transparent!important}
+header{border-bottom-color:#d2d0c8!important}
+header small{color:#59636d!important}
+h1,h2,h3,h4,h5,h6,
+header b,header strong,
+.stats strong,.dashboard-v13-kpis strong,
+.dashboard-v13-card-head h3{color:#202b35!important}
+p,small,label,li,td,th,
+.dashboard-v13-card p,.dashboard-v13-card-head>span,
+.dashboard-v13-kpis small,.dashboard-v13-kpis span{
+  color:#4d5964!important;
+  opacity:1!important;
+}
+.panel,.stats section,.dashboard-v13-card,.skill-radar-card,
+.employee-skill-card,.comment-item,.command-panel{
+  background:#f5f4ef!important;
+  border-color:#d2d0c8!important;
+  box-shadow:0 1px 2px rgba(28,35,40,.035)!important;
+}
+.command-panel .stats section,
+.roster-panel>div:has(>label),
+.employee-switcher,.employee-skills-toolbar,
+.employee-skills-stats>div,.booking-edit-card,.period-action,
+.comment-compose,.comment-count,.language-toggle{
+  background:#eeede7!important;
+  border-color:#d2d0c8!important;
+}
+button{
+  color:#293744!important;
+  background:#f5f4ef!important;
+  border-color:#c8c6be!important;
+}
+button:hover{background:#e9e8e1!important;border-color:#9d9b92!important}
+input,select,textarea,input[type=month],td input,
+.employee-switcher-controls input,.employee-switcher-controls select{
+  color:#202b35!important;
+  background:#f8f7f2!important;
+  border-color:#aaa99f!important;
+}
+input::placeholder,textarea::placeholder{color:#66717b!important;opacity:1!important}
+th{background:#e9e8e1!important;color:#35424d!important}
+td,th{border-bottom-color:#d5d3cb!important}
+tr:hover td{background:#eeede7!important}
+
+/* Sidebar: keep every navigation item dark with readable light labels.
+   This intentionally overrides the global button surface rule above. */
+aside{
+  background:#172b40!important;
+  color:#f5f7f9!important;
+  border-right:1px solid #31465a!important;
+}
+aside h2{color:#fff!important}
+aside p,aside small{color:#d8e0e7!important;opacity:1!important}
+aside button,
+aside nav button,
+aside [role="navigation"] button,
+aside button:not(.chosen){
+  color:#f0f4f7!important;
+  background:#263f56!important;
+  border:1px solid #3b566e!important;
+  font-weight:600!important;
+  opacity:1!important;
+}
+aside button:hover,
+aside nav button:hover,
+aside [role="navigation"] button:hover{
+  color:#fff!important;
+  background:#365875!important;
+  border-color:#52728d!important;
+}
+aside button.chosen,
+aside nav button.chosen,
+aside button[aria-current="page"],
+aside button[aria-pressed="true"]{
+  color:#fff!important;
+  background:#416987!important;
+  border:1px solid #6e8ca5!important;
+  box-shadow:inset 3px 0 #d5e2ec!important;
+  font-weight:700!important;
+}
+@media(max-width:580px){
+  aside{background:#172b40!important}
+  aside button,aside nav button{background:#263f56!important;color:#f0f4f7!important}
+  aside button.chosen{background:#416987!important;color:#fff!important}
+  main{background:#e8e6e0!important}
+}
