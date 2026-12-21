@@ -539,3 +539,105 @@ aside button[aria-pressed="true"]{
   aside button.chosen{background:#416987!important;color:#fff!important}
   main{background:#e8e6e0!important}
 }
+
+
+/* Skill matrix: readable values on every heatmap level + unmistakable hover */
+.skill-matrix td,
+.skill-matrix-cell,
+.skill-cell,
+[class*="skill-matrix"] td,
+[class*="skillMatrix"] td,
+[class*="skill-heatmap"] td,
+[class*="skillHeatmap"] td{
+  color:#ffffff!important;
+  font-weight:700!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.48)!important;
+  -webkit-text-fill-color:#ffffff!important;
+}
+/* The matrix currently paints level cells inline; keep their semantic fill,
+   but force the value to a high-contrast foreground. */
+.skill-matrix td[style*="background"],
+[class*="skill-matrix"] td[style*="background"],
+[class*="skillMatrix"] td[style*="background"],
+[class*="skill-heatmap"] td[style*="background"],
+[class*="skillHeatmap"] td[style*="background"],
+td[style*="background-color: rgb(21"],
+td[style*="background-color: rgb(22"],
+td[style*="background-color: rgb(23"]{
+  color:#fff!important;
+  font-weight:700!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.5)!important;
+  -webkit-text-fill-color:#fff!important;
+}
+.skill-matrix td:hover,
+.skill-matrix-cell:hover,
+.skill-cell:hover,
+[class*="skill-matrix"] td:hover,
+[class*="skillMatrix"] td:hover,
+[class*="skill-heatmap"] td:hover,
+[class*="skillHeatmap"] td:hover{
+  filter:brightness(1.16) saturate(1.12)!important;
+  outline:2px solid #172b40!important;
+  outline-offset:-2px!important;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.78)!important;
+  position:relative;
+  z-index:1;
+  cursor:default;
+}
+.skill-matrix th,.skill-matrix thead th,
+[class*="skill-matrix"] th,[class*="skillMatrix"] th{
+  color:#253342!important;
+  background:#e2e1db!important;
+  font-weight:750!important;
+}
+
+/* Language switch: active and inactive are distinct in color, border and depth */
+.language-toggle{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:4px!important;
+  padding:4px!important;
+  background:#d9dce0!important;
+  border:1px solid #929ba5!important;
+  border-radius:11px!important;
+  box-shadow:inset 0 1px 2px rgba(20,30,40,.12)!important;
+}
+.language-toggle button{
+  min-width:42px!important;
+  min-height:34px!important;
+  padding:6px 13px!important;
+  border:1px solid transparent!important;
+  border-radius:8px!important;
+  background:transparent!important;
+  color:#364452!important;
+  font-weight:750!important;
+  opacity:1!important;
+  box-shadow:none!important;
+}
+.language-toggle button[aria-pressed="true"],
+.language-toggle button.active,
+.language-toggle button.chosen{
+  background:#173e60!important;
+  border-color:#102f4a!important;
+  color:#ffffff!important;
+  box-shadow:0 2px 5px rgba(16,36,55,.28)!important;
+}
+.language-toggle button[aria-pressed="false"]{
+  background:#f4f5f6!important;
+  color:#364452!important;
+  border-color:#b6bec6!important;
+}
+.language-toggle button:not([aria-pressed]):not(.active):not(.chosen){
+  background:#f4f5f6!important;
+  color:#364452!important;
+  border-color:#b6bec6!important;
+}
+.language-toggle button:hover{
+  filter:brightness(.94)!important;
+  border-color:#526b80!important;
+  transform:none!important;
+}
+.language-toggle button:focus-visible{
+  outline:3px solid #2877b8!important;
+  outline-offset:2px!important;
+}
